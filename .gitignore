@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.sites-runtime/
+.test-output/
+*.local
+.env*
+!.env.example
+*.log
