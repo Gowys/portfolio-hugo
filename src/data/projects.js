@@ -1,6 +1,8 @@
 // Semua isi modal dan indeks ada di sini. Gunakan nama file dari public/projects/<id>/.
+import { publicAsset } from '../utils/publicAsset'
+
 const repo = (name, label='GitHub', path='') => ({label,url:'https://github.com/Gowys/'+name+path})
-const gallery = (id, items) => items.map(([file,alt])=>({src:'/projects/'+id+'/'+file, alt}))
+const gallery = (id, items) => items.map(([file,alt])=>({src:publicAsset('projects/'+id+'/'+file), alt}))
 const mock = (id, names) => gallery(id,names.map((name,i)=>[(i+1)+'.svg','Ilustrasi · '+name]))
 const yorindo = 'https://github.com/kadaxyorindo-ops/frontend-analytic-yorindo'
 const featured = [

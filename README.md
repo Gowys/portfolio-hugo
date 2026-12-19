@@ -24,6 +24,23 @@ Untuk memeriksa versi produksi, jalankan `npm run build` lalu `npm run preview`.
 - `src/components/Portrait.jsx` menampilkan foto asli, stiker, dan efek warna saat foto ditekan.
 - `src/styles.css` dan `src/responsive.css` berisi tata letak, animasi, dan mode pengurangan gerakan. Pada mode ini, deretan gambar dapat digeser secara manual.
 
+## GitHub Pages
+
+Repository ini memakai GitHub Actions untuk menerbitkan situs ke `https://gowys.github.io/portfolio-hugo/`. Nilai `base` di `vite.config.js` harus tetap `/portfolio-hugo/` karena nama repositorinya `portfolio-hugo`.
+
+1. Di GitHub, buka repository `Gowys/portfolio-hugo` â†’ **Settings** â†’ **Pages**.
+2. Pada **Build and deployment**, pilih **GitHub Actions** sebagai sumber.
+3. Push perubahan ke branch `main`. Workflow `.github/workflows/deploy.yml` akan memasang dependensi, membangun `dist/`, lalu menerbitkannya.
+4. Pantau tab **Actions** sampai workflow berhasil. Jika muncul `Get Pages site: Not Found` pada langkah **Setup Pages**, pastikan sumber Pages pada langkah 2 sudah disimpan, lalu jalankan ulang workflow.
+
+Untuk push perubahan dari terminal VS Code:
+
+```sh
+git add .
+git commit -m "Fix asset paths for GitHub Pages"
+git push
+```
+
 ## Vercel
 
 1. Unggah isi ZIP sumber ke repo khusus untuk portofolio. Pastikan package.json dan folder src serta public ada di root. Jangan sertakan folder lain di komputer, node_modules, .test-output, atau dist.

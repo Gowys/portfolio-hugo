@@ -6,6 +6,7 @@ import Portrait from './components/Portrait'
 import Projects from './components/Projects'
 import Tools from './components/Tools'
 import logo from '../favicon.svg'
+import { publicAsset } from './utils/publicAsset'
 
 const email = 'hugoestowork@gmail.com'
 const roles = [
@@ -54,7 +55,7 @@ function Hero() {
       <p>Saya membuat web, merancang UI/UX, dan menulis dokumentasi. Biasanya dimulai dari satu pertanyaan kecil, <em>“Kok ribet, ya?”</em></p>
       <div className="hero-actions">
         <a className="btn primary" href="#projects">Lihat karya <ArrowDownRight/></a>
-        <a className="text-link" href="/Hugo-Abigael-CV.pdf" download>Unduh CV <Download size={18}/></a>
+        <a className="text-link" href={publicAsset('Hugo-Abigael-CV.pdf')} download>Unduh CV <Download size={18}/></a>
       </div>
     </div>
   </section>

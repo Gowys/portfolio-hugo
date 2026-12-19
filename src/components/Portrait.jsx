@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
+import { publicAsset } from '../utils/publicAsset'
 
 function Stamp() {
   const edge = Array.from({length:88},(_,i)=>{
@@ -32,7 +33,7 @@ export default function Portrait(){
     <div className="photo-stack">
       <button className="print" aria-pressed={color} onClick={()=>setColor(!color)}
         aria-label="Tampilkan foto berwarna" title="Klik untuk mengganti warna foto">
-        <img src="/hugo.jpeg" width="1280" height="1280" alt="Hugo Abigael memakai kacamata dan kemeja bergaris" fetchPriority="high"/>
+        <img src={publicAsset('hugo.jpeg')} width="1280" height="1280" alt="Hugo Abigael memakai kacamata dan kemeja bergaris" fetchPriority="high"/>
       </button>
       <div className="tape" aria-hidden="true"/>
       <svg className="rays" aria-hidden="true" viewBox="0 0 120 115"><path d="M56 87Q26 75 6 79M70 60Q40 29 29 26M92 43L84 6"/></svg>

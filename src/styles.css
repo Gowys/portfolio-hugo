@@ -17,7 +17,7 @@
 }
 html {scroll-behavior:smooth;scroll-padding-top:78px}
 body {margin:0;background:var(--paper);color:var(--ink);font:450 16px/1.56 var(--font-sans)}
-body:before {content:'';position:fixed;inset:0;background:url('/grain.svg');opacity:.055;pointer-events:none;z-index:31}
+body:before {content:'';position:fixed;inset:0;background:url('./assets/grain.svg');opacity:.055;pointer-events:none;z-index:31}
 ::selection {background:#ffda54;color:var(--ink)}
 button,a {cursor:pointer;touch-action:manipulation}
 button:disabled {opacity:.45;cursor:default}
