@@ -140,7 +140,7 @@ const archive = [
       'Saya ikut mendesain antarmuka, menyusun struktur data Firebase, dan mengerjakan logika aplikasi dalam tim praktikum.',
       'Kami memetakan hubungan pengguna dan transaksi dalam ERD. Autentikasi menjadi titik awal untuk mengaitkan pembelian dengan akun. Data tiket bisa dibaca dan diperbarui dari aplikasi, lalu diakses lagi dari riwayat.',
       'Prototipe Flutter mencakup autentikasi, pengelolaan data, dan riwayat pembelian tiket. Proyek ini membantu saya menghubungkan keputusan di layar dengan data yang harus tersedia saat pengguna kembali.',
-    ],[],gallery('mobile',[['1.svg','Ilustrasi · Pilihan tiket']])),
+    ],[{label:'Behance',url:'https://www.behance.net/gallery/238045511/Zootix-Zoo-Ticket-Booking-App'}],[]),
   record('swaradana','Swaradana Music Store',2024,'Web','Web Developer',['PHP','MySQL','Scribe'],
     'Dari isi keranjang sampai perubahan status pesanan dalam 83 langkah panduan.',[
       'Toko alat musik fiktif ini memiliki dua sisi. Pelanggan membeli barang dan admin mengatur produk serta status pesanan.',
@@ -243,14 +243,14 @@ const concepts = [
       'Saya mengeksplorasi konsep aplikasi seluler untuk mencari laundry, melihat harga, dan memesan antar jemput.',
       'Alur konsepnya dimulai dari pencarian layanan di sekitar pengguna, dilanjutkan dengan memeriksa harga dan membuat pesanan. Penjemputan menjadi bagian dari proses pemesanan sehingga pengguna dapat merencanakan bagaimana pakaiannya sampai ke laundry.',
       'Hasilnya berupa prototipe. Kalau diteruskan, hal pertama yang ingin saya cek adalah apakah orang bisa membedakan harga cuci dan ongkos jemput sebelum memesan.',
-    ],[],[],'Konsep aplikasi'),
+    ],[{label:'Behance',url:'https://www.behance.net/gallery/238061137/Beubeursih-Online-Laundry-Service-App'}],[],'Konsep aplikasi'),
   record('egaopop','EgaoPop',null,'Desain','Desainer UI/UX',['UI/UX','Web design'],
     'Mencari keseimbangan antara karakter merek dan keterbacaan katalog merchandise anime.',[
       'Barang koleksi biasanya sudah penuh warna dan detail. Kalau semua elemen halaman sama ramainya, calon pembeli harus bekerja ekstra untuk membandingkan produk.',
       'Saya mengeksplorasi konsep website untuk merek kecil yang menjual merchandise anime.',
       'Fokus desainnya ada pada cara memperkenalkan merek dan memberi ruang bagi produk. Salah satu pertanyaan yang menurut saya penting adalah apakah pengunjung masih bisa memindai nama dan jenis barang ketika gambar produknya sangat beragam.',
       'Keluaran proyek ini berupa konsep visual website. Pengujian yang ingin saya lakukan berikutnya adalah meminta pengunjung mencari satu jenis merchandise dan mengamati bagian yang mereka lihat lebih dulu.',
-    ],[],[],'Konsep website'),
+    ],[{label:'Behance',url:'https://www.behance.net/gallery/238129619/Egao-Pop-Cute-Anime-Merchandise-Website'}],[],'Konsep website'),
 ]
 
 export const projects = [...featured, ...studies, ...archive, ...concepts]
