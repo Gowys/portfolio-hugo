@@ -69,37 +69,41 @@ const studies = [
     id:'garmentiyus',title:'Garmentiyus',year:2024,category:'Web',context:'Proyek UMKM · ITENAS',role:'UI Designer & Web Developer',
     intro:'Satu desain kaus, lima ukuran. Bagaimana admin tahu persis berapa yang perlu dijahit?',
     color:'#f6c3ad',tools:['Laravel','PHP','MySQL','HTML','CSS','JavaScript'],
-    images:gallery('garmentiyus',[['c03-home.jpg','Beranda Garmentiyus'],['c11-katalog.jpg','Katalog konveksi'],['c13-kaos.jpg','Rincian pesanan kaus']]),
+    images:gallery('garmentiyus',[['behance-cover.png','Sampul proyek Garmentiyus di Behance']]),
     star:{
       situation:'Pesanan konveksi Mang Iyus berbeda dari belanja satu baju siap pakai. Pelanggan bisa membawa desain sendiri dan memesan beberapa ukuran sekaligus. Angka total saja tidak cukup untuk bagian produksi.',
       task:'Dalam proyek Sistem Informasi Berbasis Web, saya ikut menyusun desain Figma, mengerjakan front-end, login dan registrasi, serta manajemen produk admin.',
       action:'Saya menghubungkan rancangan katalog dengan alur pemesanan. Pada versi aplikasi di repo, jumlah tiap ukuran harus berupa bilangan bulat yang tidak negatif. Sistem menjumlahkan seluruh ukuran, menolak pesanan kosong, lalu mengalikan jumlah itu dengan harga produk. File desain bisa dilampirkan ke pesanan.',
       result:'Misalnya, dua kaus M dan tiga L tetap tercatat sebagai dua ukuran berbeda meski harga dihitung untuk lima kaus. Admin bisa memeriksa rinciannya saat memproses pesanan. Bukti pembayaran ditangani terpisah dari file desain.',
-    },links:[repo('garmentiyus'),repo('garmentiyus','Alur pesanan','/blob/main/app/Http/Controllers/ShopController.php')],
+    },links:[{label:'Behance',url:'https://www.behance.net/gallery/238025229/Garmentiyus-Simple-Tailor-Service-Website'},repo('garmentiyus'),repo('garmentiyus','Alur pesanan','/blob/main/app/Http/Controllers/ShopController.php')],
   },
   {
     id:'etd',title:'Website ETD ITENAS',year:2025,category:'Desain',context:'Skripsi',role:'Peneliti & Front-End Developer',
     intro:'Di repositori kampus, menemukan judul dan memastikan isinya relevan adalah dua tugas berbeda.',
     color:'#d5cef6',tools:['Vue.js','UCD','WCAG 2.1','Evaluasi Heuristik'],
-    images:mock('etd',['Pencarian karya ilmiah','Daftar hasil','Detail karya']),
+    images:gallery('etd',[['etd-home.png','Halaman utama ETD ITENAS'],['etd-collection.png','Halaman koleksi ETD ITENAS']]),
     star:{
       situation:'Mahasiswa yang tahu judul lengkap bisa langsung mencari. Pengguna yang baru punya topik perlu membandingkan beberapa hasil sebelum membuka dokumen. Keduanya bergantung pada informasi yang bisa dibaca dan navigasi yang mudah diikuti.',
       task:'Skripsi saya membahas implementasi front-end website ETD ITENAS dengan perhatian pada kebutuhan pengguna dan aksesibilitas.',
       action:'Saya menggunakan User-Centered Design untuk memahami kebutuhan pengguna dan Vue.js untuk menerjemahkan rancangan ke antarmuka. WCAG 2.1 menjadi acuan aksesibilitas. Evaluasi heuristik dipakai untuk menilai kegunaan, misalnya apakah status setelah pengguna melakukan pencarian cukup jelas.',
       result:'Hasil skripsi berupa implementasi antarmuka dan evaluasi heuristik. Keduanya memberi dasar untuk membahas perbaikan. Evaluasi heuristik sendiri belum cukup untuk menyatakan seluruh kriteria WCAG terpenuhi.',
-    },links:[],note:'Tampilan pencarian dibuat ulang sebagai ilustrasi. Naskah dan prototipe skripsi belum ditautkan.',
+    },links:[{label:'Lihat ETD ITENAS',url:'https://etd-itenas.netlify.app/'}],
   },
   {
     id:'rcs',title:'Rail Cargo Tracking System',year:2024,category:'Desain',context:'Magang PT KAI',role:'UI/UX Designer Intern',
     intro:'Saat mengecek kiriman, informasi apa yang harus bisa ditemukan dalam sekali lihat?',
     color:'#ffd8a8',tools:['Figma','UI/UX','Wireframe','Prototype'],
-    images:mock('rcs',['Pencarian kiriman','Status pengiriman','Alur antartitik']),
+    images:gallery('rcs',[
+      ['01-beranda-pelanggan.png','Beranda pelanggan RailTrack'],
+      ['02-hasil-lacak-resi.png','Hasil pelacakan resi RailTrack'],
+      ['03-rute-kereta.png','Rute kereta RailTrack'],
+    ]),
     star:{
       situation:'Pelacakan kargo melibatkan perjalanan antarestasiun. Orang yang ingin mengecek satu kiriman perlu menemukan statusnya, sementara admin yang mengelola data membutuhkan rincian yang lebih lengkap.',
       task:'Saat magang di PT KAI, saya membantu memperjelas tata letak dan urutan interaksi pada aplikasi web internal. Fokus saya ada pada antarmuka dan prototipe.',
       action:'Saya membuat wireframe dan merangkai layar di Figma menjadi alur yang bisa diklik. Dengan begitu, saat berdiskusi dengan pengembang kami bisa meninjau perpindahan dari pencarian ke rincian kiriman, lalu menyesuaikan komponen dengan kebutuhan dan batas implementasi.',
       result:'Tim memiliki prototipe interaktif untuk meninjau alur pelacakan. Bagian yang paling membantu saya saat diskusi adalah bisa menunjukkan di langkah mana pengguna perlu melihat ringkasan dan kapan detail dibutuhkan.',
-    },links:[],note:'Aplikasi internal. Ilustrasi ini fiktif dan tidak menggunakan desain asli, data operasional, atau dokumen PT KAI.',
+    },links:[{label:'Panduan RailTrack',url:'https://github.com/Gowys/RailTracking/tree/main/docs/user-guide/images'}],note:'Screenshot berasal dari panduan pengguna RailTrack. Data contoh di layar bukan data operasional KAI.',
   },
 ]
 
@@ -129,7 +133,7 @@ const archive = [
       'Saya ikut merancang dan membangun alur latihan di Flutter, termasuk kalkulator BMI, pengingat, dan panduan gerakan.',
       'Tim memecah fitur menjadi user story dan sprint di Jira. Saat pengujian, hasil yang diharapkan dibandingkan dengan perilaku aktual untuk tiap fungsi. Contohnya, halaman riwayat bisa terbuka, tetapi datanya belum diperbarui secara real-time.',
       'Laporan tim mencatat keberhasilan fungsi 85%. Angka ini mengukur hasil pengujian fitur. Foto profil, nama pengguna, dan pembaruan riwayat masih punya keterbatasan.',
-    ],[],gallery('mobile',[['2.svg','Ilustrasi · Pilihan latihan'],['3.svg','Ilustrasi · Progres latihan']])),
+    ],[{label:'Behance',url:'https://www.behance.net/gallery/238013997/FitLife-Simple-Home-Workout-App'}],gallery('mobile',[['fitlife-behance.png','Sampul proyek FitLife di Behance']])),
   record('zootix','Zootix',2024,'Mobile','UI Designer & Mobile Developer',['Flutter','Dart','Firebase'],
     'Membeli tiket kebun binatang dan menemukannya lagi setelah aplikasi ditutup.',[
       'Sebelum berkunjung, pengunjung perlu memeriksa jadwal dan harga. Setelah membeli, yang mereka cari justru tiket yang pernah dipesan.',
